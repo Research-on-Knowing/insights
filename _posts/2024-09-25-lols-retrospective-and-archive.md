@@ -28,9 +28,13 @@ By centering the design on Concepts rather than syntax, LoLs demonstrated that d
 - **2017:** [The web workbench in JavaScript and OMetaJS]({{ site.baseurl }}{% post_url 2017-06-24-bringing-lols-to-the-web %}); [Open the Workbench](https://jamiedouglass.github.io/LanguageWorkbench/).
 - **2020:** [The JNode environment and LoLsServer]({{ site.baseurl }}{% post_url 2020-08-07-jnode-environment-and-lols-server %}).
 
+## Project archive
+
+- The [language-of-languages-archive repository](https://github.com/Research-on-Knowing/language-of-languages-archive) keeps the papers, slides, grammars, and examples in one place, with a short history of the project.
+
 ## Source code
 
 - [LanguageWorkbench](https://github.com/jamiedouglass/LanguageWorkbench), [LoLsOMetaJS](https://github.com/jamiedouglass/LoLsOMetaJS), [LoLsWorkbench](https://github.com/jamiedouglass/LoLsWorkbench), and [LoLsServer](https://github.com/jamiedouglass/LoLsServer).
 - The original project website is preserved in the [LanguageOfLanguages repository](https://github.com/Research-on-Knowing/LanguageOfLanguages).
 
-All documentation, papers, slides, and source code remain archived and available open source under the MIT license for researchers and tool creators interested in language workbenches and concept unification.
+The source code is open source under the MIT license. The papers, slides, and documentation are archived for researchers and tool creators interested in language workbenches and concept unification. Some carry their own copyright notices.
